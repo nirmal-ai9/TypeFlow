@@ -3,7 +3,7 @@
 TypeFlow is a typing practice application designed to keep the experience simple, fast, and distraction-free. It measures your typing speed and accuracy in real time, allowing you to focus on improving rather than navigating a complicated interface.
 
 This project started as a way to learn frontend development, but gradually evolved into a complete application with multiple iterations, UI improvements, and performance optimizations. Every version has been an opportunity to experiment with new ideas while keeping the experience lightweight and enjoyable.
-
+ 
 # Screenshot 
 
 ## Landing page :
